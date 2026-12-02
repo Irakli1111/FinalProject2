@@ -124,7 +124,6 @@ internal class Student
         this.Address = address;
         this.BirthDate = birthdate;
         this.RollNumber = rollnumber;
-        this.Age = age;
         this.Gender = gender;
         this.Skills = skills;
         this.Grade = grade;

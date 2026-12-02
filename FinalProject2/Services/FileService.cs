@@ -9,22 +9,15 @@ internal class FileService
 
     public async Task SaveStudentsAsync(List<Student> students)
     {
-        using StreamWriter sw = new StreamWriter(FilePath);
-        JsonSerializerOptions options = new JsonSerializerOptions
-        {
             WriteIndented = true
         };
-        string jsonString = JsonSerializer.Serialize(students, options);
-        await sw.WriteLineAsync(jsonString);
 
         Console.WriteLine("Students successfully saved!");
     }
     public async Task<List<Student>> LoadStudentsAsync()
     {
         if (!File.Exists(FilePath))
-        {
             return new List<Student>();
-        }
 
         try
         {
