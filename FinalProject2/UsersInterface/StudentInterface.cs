@@ -2,8 +2,11 @@
 
 namespace FinalProject2.UsersInterface;
 
-internal interface UserInterface
+internal interface StudentInterface
 {
+
+
+    Task LoadStudentsAsync();
 
     Task AddStudentAsync(Student student);
 
@@ -14,6 +17,8 @@ internal interface UserInterface
     Task SearchStudentByRollNumberAsync();
 
     Task RenewStudentDescriptionAsync();
+
+    Task SaveStudentsAsync();
 
     Task LogOutAsync();
 }

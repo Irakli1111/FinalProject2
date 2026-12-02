@@ -8,15 +8,15 @@ Student student = new Student();
 Client client = new Client();
 Admin admin = new Admin();
 Guest guest = new Guest();
-Console.WriteLine("Student Info: ", student.Id = 11, student.FirstName = "Johny", student.LastName = "English", 
+Console.WriteLine("Student Info: ", student.Id = 11, student.FirstName = "Johny", student.LastName = "English",
     student.Email = "JohnyEnglish189541@gmail.com", student.PhoneNumber = "597042894", student.Address = "Tbilisi",
-    student.BirthDate = new(1998, 1, 11), student.RollNumber = 593, student.Age = 28, student.Gender = Gender.Male, 
-    student.Skills = Skills.Programming, student.Grade = 'A', student.Courses = Courses.APComputerSciencePrinciples, 
+    student.BirthDate = new(1998, 1, 11), student.RollNumber = 593, student.Gender = Gender.Male,
+    student.Skills = Skills.Programming, student.Grade = 'A', student.Courses = Courses.APComputerSciencePrinciples,
     student.Description = "Very good student, he is clever and very hardworking.");
 Console.WriteLine(client.Name = "Johny English", client.Email = "JohnyEnglish189541@gmail.com");
 Console.WriteLine(client);
 StudentService studentService = new StudentService();
-UserInterface userInterface = studentService;
+StudentInterface userInterface = studentService;
 await studentService.LoadStudentsAsync();
 await userInterface.AddStudentAsync(student);
 
